@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Rajasekhar Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">Rajasekhar</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section id="hero">
+
+        <h1>Hello, I'm <span>Rajasekhar</span></h1>
+
+        <p>Full Stack Django Developer</p>
+
+        <div class="btn-group">
+
+            <button class="btn btn-primary">
+                Hire Me
+            </button>
+
+            <button class="btn btn-secondary">
+                Download Resume
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img src="data:image/jpeg;base64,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" alt="profile">
+
+            </div>
+
+            <div class="about-content">
+
+                <p>
+                    I am a passionate Full Stack Web Developer skilled in
+                    HTML, CSS, JavaScript, Python, Django, and MySQL.
+
+                    I developed projects like To-Do App,
+                    Movie Hub, and Secure UPI Fraud Detection System.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">Django</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Git</div>
+            <div class="skill-card">GitHub</div>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?q=80&w=1000&auto=format&fit=crop"
+                    alt="project">
+
+                <div class="project-content">
+
+                    <h3>To-Do App</h3>
+
+                    <p>
+                        Django CRUD application for managing tasks.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=1000&auto=format&fit=crop"
+                    alt="project">
+
+                <div class="project-content">
+
+                    <h3>Movie Hub</h3>
+
+                    <p>
+                        Movie website using MySQL database integration.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="project-card">
+
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000&auto=format&fit=crop"
+                    alt="project">
+
+                <div class="project-content">
+
+                    <h3>UPI Fraud Detection</h3>
+
+                    <p>
+                        Machine Learning project for fraud detection.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-container">
+
+            <!-- EMAIL -->
+
+            <p>
+                Email :
+                <a href="mailto:rajasekhar@gmail.com">
+                    rajasekhar@gmail.com
+                </a>
+            </p>
+
+            <!-- LINKEDIN -->
+
+            <p>
+                LinkedIn :
+                <a href="https://www.linkedin.com/" target="_blank">
+                    linkedin.com/in/rajasekhar
+                </a>
+            </p>
+
+            <!-- GITHUB -->
+
+            <p>
+                GitHub :
+                <a href="https://github.com/" target="_blank">
+                    github.com/rajasekhar
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+    <!-- <section id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="contact-container">
+
+      <p>Email: rajasekhar@gmail.com</p>
+
+      <p>GitHub: github.com/rajasekhar</p>
+
+      <p>LinkedIn: linkedin.com/in/rajasekhar</p>
+
+    </div>
+
+  </section> -->
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            © 2026 Rajasekhar | All Rights Reserved
+        </p>
+
+    </footer>
+
+    <!-- JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
